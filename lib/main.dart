@@ -14,7 +14,12 @@ class MainApp extends StatelessWidget
     return const MaterialApp(
       home: Scaffold(
         body: Center(
-          child: Text('Hello World From Flutter!',style: TextStyle(color: Colors.amberAccent),),
+          child: Column(mainAxisSize: .min,
+            children: [
+              Text('Hello World From Flutter!',style: TextStyle(color: Colors.amberAccent)),
+               Text('This is ME!',style: TextStyle(color: Colors.brown)),
+            ],
+          ),
         ),
       ),
     );
