@@ -14,7 +14,7 @@ class MainApp extends StatelessWidget
     return const MaterialApp(
       home: Scaffold(
         body: Center(
-          child: Text('Hello World From Flutter!'),
+          child: Text('Hello World From Flutter!',style: TextStyle(color: Colors.deepOrangeAccent),),
         ),
       ),
     );
