@@ -18,16 +18,25 @@ class MainApp extends StatelessWidget
             children: [
               Text('Hello World From Flutter!',style: TextStyle(color: Colors.amberAccent)),
                Text('This is ME!',style: TextStyle(color: Colors.deepOrangeAccent)),
-               IconButton(onPressed:() {
-                
-                 print('Ok');
-                 return;
-                  
-               }, icon: Icon(Icons.access_alarm))
+               IconButton(onPressed:()=>_triggerAlarm 
+             , icon: Icon(Icons.access_alarm))
             ],
           ),
         ),
       ),
     );
+  }
+
+  void _triggerAlarm()
+  {
+
+              {
+                
+                 print('Alarm is gone off');
+                 return;
+                  
+               }
+
+
   }
 }
